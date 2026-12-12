@@ -1,0 +1,259 @@
+*
+{
+    box-sizing: border-box;
+}
+body h1,h2,h3,p{
+    margin: 0;
+}
+/* --------------- spacing------------- */
+.padding-20
+{
+    padding: 20px;
+}
+.m-auto
+{
+    margin: auto;
+}
+.mtop-10
+{
+    margin-top: 10px;
+}
+.ptop-10
+{
+    padding-top: 10px;
+}
+/* -------------- border-------------- */
+.radius-20
+{
+    border-radius: 20px;
+}
+.border-circle{
+    border-radius: 50%;
+}
+.border-none
+{
+    border: none;
+}
+/* -------------- text----------------- */
+.color-w
+{
+    color: #fff;
+}
+.text-center
+{
+    text-align: center;
+}
+.color-b
+{
+    color:#b7daf4;
+}
+
+/* --------------- float---------------- */
+.clear-fix
+{
+    clear: both;
+}
+.float-l{
+    float: left;
+}
+/* ------------- background color----------- */
+.bg-tomato
+{
+    background-color: tomato;
+}
+
+.bg-green
+{
+    background-color: greenyellow;
+}
+.bg-w{
+    background-color:#fff;
+}
+/* ------------ image------------- */
+.img-100
+{
+    width: 100%;
+}
+
+/*--------------------------------------------------------  */
+/* ------------first section------------ */
+body{
+    background-color: #e9e9e9;
+}
+.header{
+    background-color:#18487b;
+    
+}
+.profile-links a
+{
+    text-decoration: none;
+    color: #ffff;
+    background-color: #2a5685;
+    border-radius: 20px;
+    padding: 10px 15px;
+    border: 0.5px solid rgb(255, 255, 255,0.3) ;
+    font-size: 16px;
+    margin: 0 5px;
+}
+.profile-links{
+    padding-bottom: 20px;
+}
+.header h1{
+    font-size: 40px;
+    font-weight: 600;
+}
+.header h3{
+    font-size: 18px;
+    font-weight: 600;
+    padding-bottom: 30px;
+    padding-top: 20px;
+}
+/* -----------second section-------- */
+.about-item
+{
+    padding-top: 20px;
+}
+.about h2{
+    color: #0b3d73;
+    padding-bottom: 10px;
+}
+.about-img img{
+    width: 150px;
+    margin-right: 30px;
+}
+.about{
+   padding: 20px;
+   margin-top: 20px;
+}
+.about-text p{
+    padding-bottom: 12px;
+}
+.first{
+    padding-top: 12px;
+    color: #576C91;
+}
+.about-text span{
+    color:#0B67AF;
+}
+.github-link a{
+    text-decoration: none;
+    color: #fff;
+    background-color: #0B65AD;
+    border-radius: 10px;
+    padding: 10px;
+
+}
+.github-link{
+    margin-top: 10px;
+}
+/* ----------3rd section----------- */
+ .skills{
+    margin-top: 20px;
+ }
+ .skills h2
+ {
+    color: #0b3d73;
+    padding-bottom: 10px;
+ }
+.tech-skills{
+    width: 25%;
+}
+.tech-skills h3{
+    color: #0B65AD;
+}
+.tech-skills p{
+    color: #2D323F;
+}
+.inner{
+    padding:20px 0 20px 20px;
+    border-radius: 20px;
+    border: 1px solid #DDEBFE;
+    background-color: #FAFCFF;
+}
+.inner h3{
+    padding-bottom: 10px;
+}
+/* <!---------------4rd section------------------- --> */
+.experience{
+    margin-top: 20px;
+}
+.experience-item img{
+    width: 100px;
+    border: 1px solid #c1d7f6;
+    padding: 10px;
+    border-radius:10px;
+}
+.experience-text h3{
+    padding-bottom: 0px;
+    color: #1E293B;
+}
+.experience-text h4{
+    color:#0B68B1;
+
+}
+.experience-item{
+    background-color: #F8FAFC;
+    border-left: 5px solid #0B65AD;
+    margin-top: 20px;
+}
+hr{
+    border: 1px solid #DCEEFF;
+}
+.edit
+{
+    padding-left: 20px;
+}
+.experience h2{
+    color:#0b3d73;
+    padding-bottom: 10px;
+}
+
+/* <!-- ----------final last section --------> */
+.contact{
+    background-color: #18487B;
+    color: #fff;
+    margin-top: 20px;
+}
+.contact h2{
+    padding-bottom: 10px;
+}
+.contact p{
+    padding-top: 10px;
+}
+.contact hr
+{
+    border: 1px solid #466D95;
+}
+.contact-links a
+{
+    text-decoration: none;
+    color: white;
+    border: 0.5px solid #567ca4;
+    background-color: #305B88;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-right: 5px;
+}
+.contact-links
+{
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+     /* <!-- ------final section ----------> */
+.footer{
+    background-color:#071A35;
+    padding: 40px 0;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    margin-top: 20px;
+}
+.footer span
+{
+    color: #3278D9;
+}
+.container{
+    width: 70%;
+    margin: auto;
+}
